@@ -274,7 +274,7 @@
     "tdd": {
       "id": "tdd",
       "name": "TDD Extension",
-      "version": "1.1.2",
+      "version": "2.0.1",
       "description": "Drives spec-kit implementation with tests: a language-agnostic red-green-refactor loop with a per-feature test list, recorded red and green evidence, and mutation-checked test strength.",
       "author": "d0whc3r",
       "repository": "https://github.com/arrrrny/speckit-extensions",
@@ -285,11 +285,11 @@
       "category": "process",
       "effect": "read-write",
       "requires": {
-        "speckit_version": ">=0.11.9"
+        "speckit_version": ">=0.12.17"
       },
       "provides": {
         "commands": 4,
-        "hooks": 3
+        "hooks": 4
       },
       "tags": [
         "acceptance-tests",
