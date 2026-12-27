@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "updated_at": "2026-10-07T00:00:00Z",
+  "updated_at": "2026-12-27T00:00:00Z",
   "catalog_url": "https://raw.githubusercontent.com/arrrrny/speckit-extensions/master/catalog.json",
   "extensions": {
     "bug": {
@@ -274,8 +274,8 @@
     "tdd": {
       "id": "tdd",
       "name": "TDD Extension",
-      "version": "2.0.1",
-      "description": "Drives spec-kit implementation with tests: a language-agnostic red-green-refactor loop with a per-feature test list, recorded red and green evidence, and mutation-checked test strength.",
+      "version": "2.0.2",
+      "description": "Drives spec-kit implementation with tests: upstream d0whc3r v2.0.1 LLM-guided red-green-refactor loop plus deterministic zfa tdd verify gate on Dart/Flutter repos.",
       "author": "d0whc3r",
       "repository": "https://github.com/arrrrny/speckit-extensions",
       "homepage": "https://github.com/arrrrny/speckit-extensions",
@@ -352,6 +352,47 @@
       "stars": 0,
       "created_at": "2026-08-26T00:00:00Z",
       "updated_at": "2026-08-26T00:00:00Z"
+    },
+    "workaround": {
+      "id": "workaround",
+      "name": "Workaround Tracking & Revert Workflow",
+      "version": "1.0.0",
+      "description": "Rigidly track misfire workarounds in git-tracked .workarounds/<slug>/workaround.md (why, what, issue link, proper implementation plan, exit criteria), surface workarounds ready to revert, and drive their removal + proper implementation through the TDD red-green-refactor loop.",
+      "author": "arrrrny",
+      "repository": "https://github.com/arrrrny/speckit-extensions",
+      "homepage": "https://github.com/arrrrny/speckit-extensions",
+      "documentation": "https://github.com/arrrrny/speckit-extensions/blob/master/workaround/README.md",
+      "changelog": "https://github.com/arrrrny/speckit-extensions/blob/master/workaround/CHANGELOG.md",
+      "license": "MIT",
+      "category": "workflow",
+      "effect": "read-write",
+      "requires": {
+        "speckit_version": ">=0.12.17",
+        "tools": [
+          {
+            "name": "gh",
+            "required": false
+          }
+        ]
+      },
+      "provides": {
+        "commands": 6,
+        "hooks": 0
+      },
+      "tags": [
+        "workaround",
+        "misfire",
+        "tech-debt",
+        "revert",
+        "workflow",
+        "tdd"
+      ],
+      "download_url": "https://github.com/arrrrny/speckit-extensions/releases/download/workaround-v1.0.0/workaround.zip",
+      "verified": false,
+      "downloads": 0,
+      "stars": 0,
+      "created_at": "2026-12-27T00:00:00Z",
+      "updated_at": "2026-12-27T00:00:00Z"
     },
     "zuraffa": {
       "id": "zuraffa",
