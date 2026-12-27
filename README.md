@@ -62,6 +62,7 @@ speckit-extensions/
 | [`gym`](./gym) | Forge operators through warmup reps and graded exercises, then open a gate only on a full pass | [README](./gym/README.md) |
 | [`tdd`](./tdd) | Drive spec-kit implementation test-first: a language-agnostic red-green-refactor loop with a per-feature test list, recorded evidence, and mutation-checked test strength | [README](./tdd/README.md) |
 | [`chore`](./chore) | Scope, track, and implement maintenance chores (non-feature, non-bug work) — constitution-aware, routed by `gh-triage` | [README](./chore/README.md) |
+| [`workaround`](./workaround) | Rigidly track misfire workarounds in `.workarounds/<slug>/workaround.md` and revert them with proper TDD-backed implementations | [README](./workaround/README.md) |
 
 ## Install an extension
 
