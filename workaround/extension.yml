@@ -51,7 +51,7 @@ provides:
       required: false
 
   templates:
-    - name: "workaround-template.md"
+    - name: "workaround-template"
       file: "templates/workaround-template.md"
       description: "Canonical schema for .workarounds/<slug>/workaround.md"
 
